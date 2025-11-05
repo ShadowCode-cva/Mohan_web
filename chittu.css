@@ -60,10 +60,17 @@ body
     height:100vh ;
     background-image:url(homepage.jpg);
     background-size: cover;
-    background-position:center ;
+    background-position:center top;
+    background-repeat: no-repeat;
     display: flex;
     align-items: center;
     padding: 70px 10% 0;
+}
+@media (max-width: 768px) {
+    .home{
+        background-size: contain;
+        background-position: top;
+    }
 }
 .home-content {
     max-width: 600px;
@@ -599,4 +606,5 @@ input:focus, textarea:focus {
   .contact-info, .contact-form {
     flex: 1 1 100%;
   }
+
 }
